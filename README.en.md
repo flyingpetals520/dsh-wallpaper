@@ -46,7 +46,7 @@ Then restart `dsh web`.
 ### Install from GitHub (development)
 
 ```bash
-dsh plugin --profile web add github:<your-name>/dsh-wallpaper
+dsh plugin --profile web add github:flyingpetals520/dsh-wallpaper
 ```
 
 ## Structure

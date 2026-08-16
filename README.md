@@ -47,7 +47,7 @@ dsh plugin --profile web add dsh-wallpaper
 ### 从 GitHub 安装（调试）
 
 ```bash
-dsh plugin --profile web add github:<your-name>/dsh-wallpaper
+dsh plugin --profile web add github:flyingpetals520/dsh-wallpaper
 ```
 
 ## 结构

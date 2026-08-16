@@ -16,6 +16,11 @@
     "README.en.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flyingpetals520/dsh-wallpaper.git"
+  },
+  "homepage": "https://github.com/flyingpetals520/dsh-wallpaper#readme",
   "keywords": [
     "dsh",
     "deepseek-harness",
